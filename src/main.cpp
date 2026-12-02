@@ -37,6 +37,7 @@ const char* Password = "1grape23";
       Serial.println(".");
     } 
     Serial.println("Terhubung Ke Wi-Fi");
+    Serial.println("siap digunakan");
   }
 
 //memeriksa koneksi wi-fi dengan if else memanfaatkan builtin rgb
